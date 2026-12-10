@@ -1,0 +1,7 @@
+SocksPort 9150
+DataDirectory @BASE@/data
+Log notice stdout
+
+HiddenServiceDir @BASE@/hs
+HiddenServiceVersion 3
+HiddenServicePort 80 @HOST@:8090
